@@ -27,4 +27,7 @@ public class Bootcamp {
     public void setNome(String bootcampJavaDeveloper) {
 
     }
+
+    public void setDescricao(String descriçãoBootcampJavaDeveloper) {
+    }
 }

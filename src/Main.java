@@ -2,28 +2,28 @@ import java.time.LocalDate;
 
 public class Main {
     public static void main(String[] args) {
-
         Curso curso1 = new Curso();
-        curso1.setTitulo("Curso Java");
+        curso1.setTitulo("curso java");
+        curso1.setDescricao("descrição curso java");
         curso1.setCargaHoraria(8);
 
-        Mentoria mentoria1 = new Mentoria();
-        mentoria1.setTitulo("Mentoria de Carreira");
-        mentoria1.setData(LocalDate.now());
-
+        Mentoria mentoria = new Mentoria();
+        mentoria.setTitulo("mentoria de java");
+        mentoria.setDescricao("descrição mentoria java");
+        mentoria.setData(LocalDate.now());
 
         Bootcamp bootcamp = new Bootcamp();
         bootcamp.setNome("Bootcamp Java Developer");
+        bootcamp.setDescricao("Descrição Bootcamp Java Developer");
         bootcamp.getConteudos().add(curso1);
-        bootcamp.getConteudos().add(mentoria1);
+        bootcamp.getConteudos().add(mentoria);
 
+        Dev devFulano = new Dev();
+        devFulano.setNome("Fulano");
+        devFulano.inscreverBootcamp(bootcamp);
 
-        Dev devCamila = new Dev();
-        devCamila.setNome("Camila");
-        devCamila.inscreverBootcamp(bootcamp);
-
-        System.out.println("Conteúdos Inscritos Camila: " + devCamila.getConteudosInscritos());
-        devCamila.progredir();
-        System.out.println("XP atual: " + devCamila.calcularTotalXp());
+        System.out.println("Conteúdos Inscritos: " + devFulano.getConteudosInscritos());
+        devFulano.progredir();
+        System.out.println("XP: " + devFulano.calcularTotalXp());
     }
 }
