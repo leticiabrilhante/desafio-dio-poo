@@ -42,4 +42,8 @@ public class Dev {
 
         return conteudosInscritos.toString();
     }
+
+    public String getConteudosConcluidos() {
+        return null;
+    }
 }

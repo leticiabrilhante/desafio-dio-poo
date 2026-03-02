@@ -9,4 +9,13 @@ public class Curso extends Conteudo {
     public void setCargaHoraria(int i) {
     }
 
+    @Override
+    public String toString() {
+        return "Curso{" +
+                "titulo='" + getTitulo() + '\'' +
+                ", cargaHoraria=" + cargaHoraria +
+                '}';
+    }
+
+
 }

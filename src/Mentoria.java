@@ -12,4 +12,11 @@ public class Mentoria extends Conteudo {
 
     }
 
+    @Override
+    public String toString() {
+        return "Mentoria{" +
+                "titulo='" + getTitulo() + '\'' +
+                ", data=" + (data != null ? data : "Data não definida") +
+                '}';
+    }
 }

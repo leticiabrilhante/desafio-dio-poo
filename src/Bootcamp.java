@@ -30,4 +30,8 @@ public class Bootcamp {
 
     public void setDescricao(String descriçãoBootcampJavaDeveloper) {
     }
+
+    public String getNome() {
+            return null;
+    }
 }
